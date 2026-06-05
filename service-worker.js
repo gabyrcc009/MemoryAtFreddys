@@ -15,6 +15,9 @@ const FILES_TO_CACHE = [
 
     "./img/bg.png",
     "./img/logo.png",
+    "./img/logo2.png",
+    "./img/logo3.png",
+    "./img/logo4.png",
     "./img/newspaper.png",
     "./img/win.png",
 

@@ -141,7 +141,7 @@ const handleSubmit = (event) => {
 
     localStorage.setItem('player', input.value.trim());
     localStorage.setItem('night', 1);
-    window.location = './game.html';
+    window.location = './HTML/game.html';
 }
 
 document.addEventListener('keydown', (event) => {
@@ -175,7 +175,7 @@ continueButton.addEventListener('click', () => {
     }
 
     localStorage.setItem('player', input.value.trim());
-    window.location = './game.html';
+    window.location = './HTML/game.html';
 });
 
 button.setAttribute('disabled', '');

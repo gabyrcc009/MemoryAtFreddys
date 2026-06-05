@@ -2,7 +2,7 @@
     "name": "Memory at Freddy's",
     "short_name": "MemoryFNAF",
     "description": "Jogo da memória inspirado em Five Nights at Freddy's",
-    "start_url": "./HTML/index.html",
+    "start_url": "./index.html",
     "display": "fullscreen",
     "background_color": "#000000",
     "theme_color": "#000000",

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./CSS/reset.css">
+    <link rel="stylesheet" href="./CSS/login.css">
+
+    <link rel="manifest" href="./manifest.json">
+
+    <script defer src="./JS/login.js"></script>
+
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+
+    <title>Memory at Freddy's | Login</title>
+</head>
+<body>
+    <!-- Abertura do jogo -->
+    <div class="intro-overlay">
+        <img src="./img/newspaper.png" alt="FNAF 2 Newspaper" class="intro-image">
+    </div>
+
+    <form class="login-form">
+        <div class="login-main">
+            <div class="login-left">
+                <div class="login_header">
+                    <img src="./img/logo.png" alt="logo">
+                    <h1>Memory at Freddy's</h1>
+                </div>
+
+                <input type="text" placeholder="Name" class="login_input">
+        
+                <div class="menu-buttons">
+                    <button type="button" class="continue-button">Continue: Night 1</button>
+                    <button type="submit" class="login_button">New Game</button>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <div class="stars-panel">
+        <h2>Stars</h2>
+        <div class="stars-list"></div>
+    </div>
+
+    <!--Tela preta EasterEgg-->
+    <div class="secret-overlay"></div>
+
+    <!--EasterEgg Vídeo-->
+    <video class="secret-video" preload="auto"></video>
+
+    <!--Controle de Áudio estilo FNAF-->
+    <div class="audio-control">
+        <button id="play-btn">▶ Play Tape</button>
+        <button id="stop-btn">■ Stop Tape</button>
+    </div>
+
+    <audio id="bg-audio" loop>
+        <source src="./music/musicbox.mp3" type="audio/mp3">
+    </audio>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker
+                .register("./service-worker.js")
+
+                .then(() => {
+                    console.log("Service Worker registrado");
+                })
+
+                .catch(error => {
+                    console.log(error);
+                });
+        }
+    </script>
+</body>
+</html>

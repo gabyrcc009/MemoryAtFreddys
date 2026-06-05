@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="../img/logo.png" type="image/png">
+
+    <link rel="stylesheet" href="../CSS/reset.css">
+    <link rel="stylesheet" href="../CSS/game.css">
+
+    <link rel="manifest" href="../manifest.json">
+
+    <script defer src="../JS/game.js"></script>
+
+    <title>Memory at Freddy's</title>
+</head>
+<body>
+    <main>
+        <!--Controle de Áudio FNAF-->
+        <div class="audio-control">
+            <button id="play-btn">▶ Play Tape</button>
+            <button id="stop-btn">■ Stop Tape</button>
+        </div>
+
+        <audio id="bg-audio" loop>
+            <source src="../music/ambiancenoise.mp3" type="audio/mp3">
+            Seu navegador não suporta este recurso!
+        </audio>
+        <header>
+            <span class="player"></span>
+            <span class="night">Night 1</span>
+            <span class="hour">12 AM</span>
+            <span>Tempo: <span class="timer">00</span></span>
+        </header>
+
+        <div class="grid"></div>
+    </main>
+
+    <!--Camada escura-->
+    <div class="overlay"></div>
+
+    <!--Jumpscare-->
+    <video class="jumpscare-video" preload="auto"></video>
+
+    <!--Overlay do VHS-->
+    <div class="vhs-overlay"></div>
+
+    <!--Vídeo EasterEgg VHS-->
+    <video class="vhs-video" preload="auto">
+        <source src="../secret/easteregg3.mp4" type="video/mp4">
+    </video>
+
+    <!--Intro da Noite-->
+    <div class="night-intro">
+        <div class="night-intro-content">
+            <span class="night-intro-night">Night 1</span>
+            <span class="night-intro-hour">12 AM</span>
+        </div>
+
+        <div class="night-glitch-line"></div>
+    </div>
+
+    <!--Tela de vitória-->
+    <div class="night-win-screen">
+        <div class="night-win-content">
+            <h2>Shift Completed!</h2>
+
+            <div class="night-win-buttons">
+                <button type="button" class="back-login-btn">Back to Login</button>
+                <button type="button" class="next-night-btn">Next Night</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker
+                .register("../service-worker.js")
+
+                .then(() => {
+                    console.log("Service Worker registrado");
+                })
+
+                .catch(error => {
+                    console.log(error);
+                });
+        }
+    </script>
+</body>
+</html>

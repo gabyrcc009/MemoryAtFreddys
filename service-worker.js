@@ -3,7 +3,7 @@ const CACHE_NAME = "memory-at-freddys-v1";
 const FILES_TO_CACHE = [
 
     "./",
-    "./HTML/index.html",
+    "./index.html",
     "./HTML/game.html",
 
     "./CSS/login.css",

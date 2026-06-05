@@ -175,7 +175,7 @@ continueButton.addEventListener('click', () => {
     }
 
     localStorage.setItem('player', input.value.trim());
-    window.location = './HTML/game.html';
+    window.location = 'HTML/game.html';
 });
 
 button.setAttribute('disabled', '');

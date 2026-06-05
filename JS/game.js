@@ -178,7 +178,7 @@ const triggerTimerEasterEgg = () => {
 
             // Espera um pouco com a Cassidy aparecendo
             setTimeout(() => {
-                window.location.href = './index.html';
+                window.location.href = '../index.html';
             }, 1500);
         };
     }, 5000);
@@ -225,7 +225,7 @@ const showFinalScreen = () => {
     winMusic.play();
 
     winMusic.onended = () => {
-        window.location.href = './index.html';
+        window.location.href = '../index.html';
     };
 };
 
@@ -389,7 +389,7 @@ backLoginBtn.addEventListener('click', () => {
         localStorage.setItem('night', currentNight + 1);
     }
 
-    window.location.href = './index.html';
+    window.location.href = '../index.html';
 });
 
 nextNightBtn.addEventListener('click', () => {
